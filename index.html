@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Generator Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-wrapper">
+        <header>
+            <h1>I CAN HAZ MEMEZ?</h1>
+            <p>Fill out the form to start creating memes!</p>
+        </header>
+
+        <form id="meme-form">
+            <div class="input-group">
+                <label for="image-url">Image URL</label>
+                <input type="url" id="image-url" placeholder="What's the URL for your meme image?" required>
+            </div>
+
+            <div class="input-group">
+                <label for="text-top">Text On Top</label>
+                <input type="text" id="text-top" placeholder="What text do you want at the top of the meme?">
+            </div>
+
+            <div class="input-group">
+                <label for="text-bottom">Text On Bottom</label>
+                <input type="text" id="text-bottom" placeholder="What text do you want at the bottom of the meme?">
+            </div>
+
+            <div class="btn-container">
+                <button type="submit" id="submit-btn">Add Meme</button>
+            </div>
+        </form>
+    </div>
+
+    <main id="meme-gallery"></main>
+
+    <script src="script.js"></script>
+</body>
+</html>
